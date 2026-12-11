@@ -1,0 +1,8 @@
+Agent Memory Skills
+Copyright 2026 Atoms AI
+
+This Apache-2.0 repository distributes portable Agent Skills (`SKILL.md`) for
+offline use with the open-source `pycontextdb` SDK and optional hosted OAuth 2.1
+Streamable HTTP MCP connections to ContextDB Cloud (`https://api.contextdb.ai/mcp`).
+
+ContextDB and the ContextDB logo are trademarks of Atoms AI.
